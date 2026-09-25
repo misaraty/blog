@@ -10454,3 +10454,5 @@ Journal of Big Data	J. Big Data
 Knowledge-Based Systems	Knowledge-Based Syst.
 ESAIM: Mathematical Modelling and Numerical Analysis	ESAIM. Math. Model. Numer. Anal.
 Multiscale Modeling & Simulation	Multiscale Model. Simul.
+The Annals of Statistics	Ann. Stat.
+Annals of Statistics	Ann. Stat.
