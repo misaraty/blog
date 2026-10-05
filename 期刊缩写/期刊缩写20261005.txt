@@ -10458,3 +10458,6 @@ The Annals of Statistics	Ann. Stat.
 Annals of Statistics	Ann. Stat.
 Biometrics Bulletin	Biom. Bull.
 Journal of the Royal Statistical Society: Series B (Methodological)	J. R. Stat. Soc. B
+International Conference on Learning Representations	ICLR
+PMLR: Proceedings of Machine Learning Research	PMLR
+Proceedings of Machine Learning Research	PMLR
