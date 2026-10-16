@@ -10461,3 +10461,4 @@ Journal of the Royal Statistical Society: Series B (Methodological)	J. R. Stat. 
 International Conference on Learning Representations	ICLR
 PMLR: Proceedings of Machine Learning Research	PMLR
 Proceedings of Machine Learning Research	PMLR
+Materials Today Electronics	Mater. Today Electron.
