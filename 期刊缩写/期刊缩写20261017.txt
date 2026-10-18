@@ -5654,7 +5654,6 @@ Journal of Chemical Engineering of Japan	J. Chem. Eng. Jpn.
 Journal of Chemical Heath and Safetyu	J. Chem. Health Saf.
 Journal of Chemical Information and Computer Science	J. Chem. Inf. Comput. Sci.
 Journal of Chemical Information and Modeling	J. Chem. Inf. Model.
-Journal of Chemical Information and Modeling	JCIM
 Journal of Chemical Metrology	J. Chem. Metrol.
 Journal of Chemical Neuroanatomy	J. Chem. Neuroanat.
 Journal of Chemical Physics	J. Chem. Phys.
