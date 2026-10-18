@@ -10447,7 +10447,7 @@ Zoology and Ecology	Zool. Ecol.
 Zoonoses and Public Health	Zoonoses Public Health
 Zoosystematics and Evolution	Zoosyst. Evol.
 Industrial & Engineering Chemistry Research	Ind. Eng. Chem. Res.
-Advances in neural information processing systems	J. Inf. Process. Syst.
+Advances in neural information processing systems	NeurIPS
 Journal of Chemical & Engineering Data	J. Chem. Eng. Data
 Information Fusion	Inf. Fusion
 Journal of Big Data	J. Big Data
