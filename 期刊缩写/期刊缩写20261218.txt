@@ -10462,3 +10462,4 @@ PMLR: Proceedings of Machine Learning Research	PMLR
 Proceedings of Machine Learning Research	PMLR
 Materials Today Electronics	Mater. Today Electron.
 the Journal of machine Learning research	JMLR
+AMIA Summits on Translational Science Proceedings	AMIA Jt. Summits Transl. Sci. Proc.
